@@ -1,0 +1,17 @@
+FLOW IMAGE STUDIO 0.7.5 — XỬ LÝ NHÃN AI/FLOW
+
+Mỗi ảnh mới tải về đều tự quét nhãn và kiểm tra kết quả sau khi lưu. Ảnh không đủ điều kiện kiểm chứng sẽ ghi cảnh báo theo tên file; tool không báo đã xoá chỉ vì đã lưu ảnh.
+
+Với nhãn bán trong suốt đã hỗ trợ, bản mới ưu tiên đảo lớp phủ để giữ đường nét và texture nền. Kết quả xử lý nhãn không đồng nghĩa khôi phục chính xác từng pixel đã bị che kín. Thông tin phương pháp và cảnh báo xuất hiện trong trạng thái ảnh.
+
+Ảnh từng được sửa bằng bản cũ được xử lý lại từ bản gốc hợp lệ. Chỉ vùng nhãn được cập nhật; các pixel bên ngoài được kiểm tra giữ nguyên. Nếu ảnh đã thay đổi bên ngoài hoặc bản sao gốc không hợp lệ, tool không dùng dữ liệu cũ để ghi đè.
+
+DÙNG NHANH
+- Mở FlowImageTool-0.7.5.exe.
+- Ảnh mới được xử lý nhãn tự động sau khi tải.
+- Với ảnh cũ: chọn ảnh trong Thư viện rồi bấm Xoá logo Flow; nếu không chọn ảnh, nút xử lý toàn bộ ảnh đang hiển thị trong đợt.
+- Bấm xem trước để kiểm tra ảnh và đọc thông báo. Có thể Khôi phục ảnh gốc khi bản gốc và ảnh hiện tại còn khớp bản ghi.
+- Không sửa lặp trên ảnh đã được phiên bản mới kiểm chứng; tool tự nhận biết và bỏ qua.
+
+Ảnh lưu theo số prompt. Thư mục ảnh chỉ chứa ảnh; trạng thái, log và bản sao gốc nằm riêng trong dữ liệu ứng dụng tại %LOCALAPPDATA%\FlowImageTool.
+Mỗi máy/tài khoản giữ phiên đăng nhập Chrome riêng. Bản phát hành không kèm cookie, mật khẩu, tài khoản hay ảnh cá nhân.

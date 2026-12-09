@@ -1,0 +1,25 @@
+FLOW IMAGE STUDIO 0.7.5 — KẾT QUẢ KIỂM THỬ
+Ngày: 09/12/2026 (Asia/Saigon)
+
+THAY ĐỔI
+Xoá hai mẫu nhãn bán trong suốt: sao Flow và chữ AI trong nền bo tròn. Dùng đảo alpha để phục hồi thông tin nền còn trong ảnh, thay cho cách tô/vá nền gây nhòe. Không dùng làm mờ, sao chép texture hoặc tạo lại nền trong bước tự động.
+Kiểm tra mẫu, vị trí, độ trong suốt, viền sáng/tối, pixel ngoài vùng sửa và file sau khi lưu. Mẫu không khớp sẽ báo cần kiểm tra và không tự ghi sửa ảnh. Thư viện, xem trước và hàng đợi dùng cùng trạng thái chất lượng.
+
+KIỂM THỬ TRỰC TIẾP EXE
+- Chạy FlowImageTool-0.7.5.exe trên Windows và bấm Xoá logo Flow cho toàn bộ 15 ảnh đã có.
+- 001.png–015.png: 15/15 xử lý và kiểm chứng đạt; không có lỗi xoá nhãn trong bộ này.
+- 11 nhãn sao + 4 nhãn AI đều dùng đảo alpha; không dùng inpaint tự động.
+- 15/15 file hợp lệ, hash khớp bản ghi, backup gốc hợp lệ và khôi phục được.
+- 15/15 giữ nguyên từng pixel ngoài vùng sửa; tên và kích thước ảnh không đổi.
+- 15/15 file do EXE lưu khớp hoàn toàn với kết quả core đã kiểm thử trên bản sao.
+- Đã xem trực quan đủ 15 ảnh qua 3 bảng so sánh bản gốc / cách cũ / EXE mới. Đường nét mặt bàn, khung cửa, quần áo và lan can được giữ rõ; không thấy logo rõ trong bộ đã kiểm.
+- 015: bộ dò hình dạng chung còn tín hiệu mơ hồ từ nền lan can; kiểm tra alpha có dấu độc lập đạt. Cờ mơ hồ vẫn được giữ trong báo cáo kiểm thử.
+
+KIỂM THỬ TỰ ĐỘNG
+198 tests PASS trong 38,712 giây. Bao gồm khôi phục, hash guard, migration từ bản gốc, chạy lại không sửa chồng, cảnh báo đúng, mẫu sai vị trí/opacity và giữ chi tiết trên nền có ground truth.
+Các bài đo ground truth dùng ảnh kiểm thử có nền đã biết; không đồng nghĩa chứng minh khôi phục chính xác từng pixel ẩn trong mọi ảnh thực tế. Nhãn đục hoặc mẫu chưa hỗ trợ không được báo thành công tự động.
+
+EXE SHA256
+CF3684B566273CB316DFA752781E43565341C459D141A503F54EF414DA321FFD
+
+Bản phát hành chỉ có chương trình và tài liệu; không kèm tài khoản, phiên Chrome, ảnh hay dữ liệu người dùng.
